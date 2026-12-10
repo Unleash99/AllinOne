@@ -1,5 +1,10 @@
 # Riwayat perubahan
 
+## v0.7.0 — 2026-12-10
+- Kategori baru **Gambar** (13 alat): Kompres, Konversi (PNG/JPG/WEBP), Ubah Ukuran, Potong (kotak seret + rasio), Putar & Balik, Filter & Penyesuaian, Watermark, Info & EXIF (termasuk peringatan lokasi GPS), Hapus Metadata (JPEG tanpa kompresi ulang), Hapus Latar Polos, Ambil Palet Warna, Foto Profil, Ubah Banyak Gambar (ZIP).
+- Pratinjau asli dan hasil berdampingan, dengan ukuran file dan persentase perubahan.
+- Kotak "jatuhkan file" di beranda kini menyarankan alat gambar.
+
 ## v0.6.1 — 2026-12-10
 - Tombol unduh tetap berfungsi saat situs dijalankan di luar Claude (mis. GitHub Pages).
 

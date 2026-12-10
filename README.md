@@ -6,6 +6,7 @@ Kumpulan alat kecil untuk kerja harian yang berjalan sepenuhnya di browser. File
 
 | Kategori | Alat |
 |---|---|
+| **Gambar** (13) | Kompres, Konversi, Ubah Ukuran, Potong, Putar & Balik, Filter & Penyesuaian, Watermark, Info & EXIF, Hapus Metadata, Hapus Latar Polos, Ambil Palet Warna, Foto Profil, Ubah Banyak Gambar |
 | **Data** (16) | CSV Viewer, CSV Analyzer, CSV Hapus Duplikat, CSV ke JSON, JSON ke CSV, Ganti Pemisah CSV, CSV ke SQL, JSON Formatter, JSON Validator, JSON Minifier, JSON Urutkan Key, JSON Flatten, JSON Unflatten, JSON ke TypeScript, Kalkulator Statistik, Generator Data Dummy |
 | **PDF** (13) | Gabung, Pisah, Ambil Halaman, Hapus Halaman, Putar, Atur Urutan, Gambar ke PDF, Nomor Halaman, Watermark, Tanda Tangan PDF, PDF ke Gambar, PDF ke Teks, Info & Metadata |
 | **Teks** (6) | Hitung Kata, Ubah Huruf, Hapus Baris Duplikat, Urutkan Baris, Cari & Ganti, Slug URL |
@@ -31,8 +32,9 @@ Library PDF dimuat dari cdnjs saat alat PDF pertama kali dibuka:
 Di dalam `index.html`:
 
 - `T` — daftar alat teks/data. Tiap alat punya `id`, kategori `c`, nama `n`, deskripsi `d`, opsi `o`, contoh input `s`, dan fungsi `r(input, opsi)`.
+- `IMGT` — daftar alat gambar, dengan `r(gambar, opsi)` yang mengembalikan `{canvas, type, q}`, `{blob}`, atau `{html, text}`.
 - `P` — daftar alat PDF, dengan `r(files, opsi, progress)` yang mengembalikan `{files}` atau `{text}`.
-- `tool()`, `pdfTool()`, `signTool()` — tampilan halaman alat.
+- `tool()`, `imgTool()`, `pdfTool()`, `signTool()` — tampilan halaman alat.
 - `home()`, `cat()`, `saved()`, `search()` — tampilan beranda, kategori, favorit/terakhir, dan pencarian.
 
 Untuk menambah alat teks atau data, tambahkan satu objek ke `T` (dan ikon di `TI`).
