@@ -4,6 +4,7 @@
 - Kategori baru **Design** (17 alat): Color Picker (HEX, RGB, HSL, HSV, OKLCH, CMYK), Palette Generator, Gradient Generator, Shadow Generator, Border Radius, Contrast Checker (WCAG 2), Type Scale, Font Pairing, Text Shadow, Glassmorphism, CSS Blob, CSS clamp(), px ⇄ rem, Placeholder Image (PNG/JPG/WEBP), Aspect Ratio, Lorem Ipsum, SVG ke PNG.
 - Opsi slider dan pemilih warna untuk alat teks; tombol "Buat ulang" hanya di alat yang acak.
 - Kotak "jatuhkan file" di beranda mengenali file SVG.
+- Teks beranda menyebut kategori Gambar dan Design.
 
 ## v0.8.0 — 2026-12-10
 - Alat baru: **Kompres PDF** dengan tiga tingkat — Sedang dan Kuat (gambar di dalam PDF dikompres ulang, teks tetap bisa dipilih) serta Maksimal (halaman diubah jadi gambar, untuk hasil scan). Bisa beberapa file sekaligus.

@@ -490,10 +490,10 @@ function home(){nav('home');crumbs([['Beranda']]);
  app.innerHTML=`<section class="hero"><div><span class="pill"><i></i>Berjalan di browser Anda</span>
   <h1><span class="sm">Kotak Alat. <span class="chip">${T.length} alat</span></span>Semua yang kamu butuhkan.</h1>
   <h2>Langsung di <mark>browser.</mark></h2>
-  <p>PDF. Data. Teks. Utilitas. <strong>Semua diproses langsung di browser Anda</strong> — file tidak pernah meninggalkan perangkat ini.</p>
-  <p>Gabung dan tanda tangani PDF, rapikan CSV dan JSON, hitung dan ubah teks, buat password. Tanpa daftar, tanpa instal.</p></div>
+  <p>Gambar. PDF. Data. Desain. <strong>Semua diproses langsung di browser Anda</strong> — file tidak pernah meninggalkan perangkat ini.</p>
+  <p>Kompres dan potong foto, gabung dan tanda tangani PDF, rapikan CSV dan JSON, buat palet warna dan gradien. Tanpa daftar, tanpa instal.</p></div>
   <div class="udrop"><div class="zone" id="uz"><span class="tag">Jatuhkan apa saja</span><div class="plus">${svg('plus').replace('class="i"','class="i" style="width:30px;height:30px"')}</div><h3>Jatuhkan file di sini</h3><p>Kami tebak alat yang cocok untuk file Anda.</p>
-  <div class="zbtns"><label class="bigb dk">Pilih file<input type="file" id="uf" multiple hidden></label><span class="bigb" style="cursor:default">Tempel <kbd>Ctrl V</kbd></span></div><small>PDF, gambar, CSV, JSON, atau teks · tidak ada yang diunggah</small></div><div class="sugg" id="us"></div></div></section>
+  <div class="zbtns"><label class="bigb dk">Pilih file<input type="file" id="uf" multiple hidden></label><span class="bigb" style="cursor:default">Tempel <kbd>Ctrl V</kbd></span></div><small>PDF, gambar, SVG, CSV, JSON, atau teks · tidak ada yang diunggah</small></div><div class="sugg" id="us"></div></div></section>
  <section class="sec"><div class="sh"><h2>Aksi cepat</h2><p>Alat yang paling sering dipakai</p></div><div class="qa">${QA.map(id=>qi(byId[id])).join('')}</div></section>
  <section class="sec two"><div><div class="sh"><h2>Terakhir dibuka</h2>${recent().length?'<a href="#recent">Semua →</a>':''}</div>${list(recent().slice(0,4),'Belum ada','Alat yang Anda buka muncul di sini, disimpan di browser ini saja.')}</div><div><div class="sh"><h2>Favorit</h2>${favs().length?'<a href="#favorit">Semua →</a>':''}</div>${list(favs().filter(id=>byId[id]).slice(0,4),'Sematkan favorit','Klik “Jadikan favorit” di halaman alat mana pun agar muncul di sini.')}</div></section>
  <section class="sec"><div class="sh"><h2>Telusuri ${T.length} alat</h2></div><div class="cchips">${CATS.map(c=>`<a href="#s-${c[0]}" data-jump="${c[0]}">${cic(c[0])}<b>${cnt(c[0])}</b>${c[1]}</a>`).join('')}</div></section>
