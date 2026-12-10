@@ -1,5 +1,10 @@
 # Riwayat perubahan
 
+## v0.10.0 — 2026-12-10
+- Nama aplikasi diganti dari **Kotak Alat** menjadi **Ringkes**.
+- Logo baru "Laci" (lemari kecil dengan dua laci) di sidebar, plus favicon.
+- Favorit dan riwayat yang tersimpan di browser tetap terbawa.
+
 ## v0.9.0 — 2026-12-10
 - Kategori baru **Design** (17 alat): Color Picker (HEX, RGB, HSL, HSV, OKLCH, CMYK), Palette Generator, Gradient Generator, Shadow Generator, Border Radius, Contrast Checker (WCAG 2), Type Scale, Font Pairing, Text Shadow, Glassmorphism, CSS Blob, CSS clamp(), px ⇄ rem, Placeholder Image (PNG/JPG/WEBP), Aspect Ratio, Lorem Ipsum, SVG ke PNG.
 - Opsi slider dan pemilih warna untuk alat teks; tombol "Buat ulang" hanya di alat yang acak.

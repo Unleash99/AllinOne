@@ -1,4 +1,6 @@
-# Kotak Alat
+# Ringkes
+
+*Sebelumnya bernama Ringkes.*
 
 Kumpulan alat kecil untuk kerja harian yang berjalan sepenuhnya di browser. File tidak pernah diunggah ke server.
 
