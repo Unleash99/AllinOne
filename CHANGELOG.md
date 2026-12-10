@@ -1,0 +1,24 @@
+# Riwayat perubahan
+
+## v0.6.1 — 2026-12-10
+- Tombol unduh tetap berfungsi saat situs dijalankan di luar Claude (mis. GitHub Pages).
+
+## v0.6.0 — 2026-12-10
+- Tampilan baru: sidebar kategori, bilah atas dengan pencarian Ctrl K, dan penanda "Lokal".
+- Beranda: hero dengan kotak "jatuhkan file" yang menyarankan alat yang cocok; Aksi cepat; Terakhir dibuka; Favorit; bagian per kategori dengan kartu unggulan.
+- Tombol "Jadikan favorit" di setiap halaman alat.
+- Warna per kategori, latar krem hangat, font Inter Tight dan Inter.
+
+## v0.5.0 — 2026-12-10
+- Tanda Tangan PDF: titik di pojok untuk mengubah ukuran tanda tangan langsung di halaman.
+
+## v0.4.0 — 2026-12-10
+- Alat baru: Tanda Tangan PDF (gambar, ketik, atau unggah; seret ke posisi; satu halaman atau semua halaman; keterangan dan tanggal opsional).
+
+## v0.3.0 — 2026-12-10
+- Kategori PDF ditambahkan (12 alat): gabung, pisah, ambil, hapus, putar, atur urutan, gambar ke PDF, nomor halaman, watermark, PDF ke gambar, PDF ke teks, info & metadata.
+- Kategori Developer dihapus.
+- Tombol Unduh di alat teks dan data.
+
+## v0.1.0 — 2026-12-10
+- Versi pertama: kategori Data, Teks, Developer, dan Utilitas.
