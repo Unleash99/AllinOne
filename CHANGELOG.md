@@ -1,5 +1,9 @@
 # Riwayat perubahan
 
+## v0.8.0 — 2026-12-10
+- Alat baru: **Kompres PDF** dengan tiga tingkat — Sedang dan Kuat (gambar di dalam PDF dikompres ulang, teks tetap bisa dipilih) serta Maksimal (halaman diubah jadi gambar, untuk hasil scan). Bisa beberapa file sekaligus.
+- Perbaikan: error di halaman Tanda Tangan PDF setelah pindah ke halaman lain.
+
 ## v0.7.0 — 2026-12-10
 - Kategori baru **Gambar** (13 alat): Kompres, Konversi (PNG/JPG/WEBP), Ubah Ukuran, Potong (kotak seret + rasio), Putar & Balik, Filter & Penyesuaian, Watermark, Info & EXIF (termasuk peringatan lokasi GPS), Hapus Metadata (JPEG tanpa kompresi ulang), Hapus Latar Polos, Ambil Palet Warna, Foto Profil, Ubah Banyak Gambar (ZIP).
 - Pratinjau asli dan hasil berdampingan, dengan ukuran file dan persentase perubahan.
