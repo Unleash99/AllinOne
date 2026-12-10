@@ -10,6 +10,7 @@ Kumpulan alat kecil untuk kerja harian yang berjalan sepenuhnya di browser. File
 | **Data** (16) | CSV Viewer, CSV Analyzer, CSV Hapus Duplikat, CSV ke JSON, JSON ke CSV, Ganti Pemisah CSV, CSV ke SQL, JSON Formatter, JSON Validator, JSON Minifier, JSON Urutkan Key, JSON Flatten, JSON Unflatten, JSON ke TypeScript, Kalkulator Statistik, Generator Data Dummy |
 | **PDF** (14) | Kompres PDF, Gabung, Pisah, Ambil Halaman, Hapus Halaman, Putar, Atur Urutan, Gambar ke PDF, Nomor Halaman, Watermark, Tanda Tangan PDF, PDF ke Gambar, PDF ke Teks, Info & Metadata |
 | **Teks** (6) | Hitung Kata, Ubah Huruf, Hapus Baris Duplikat, Urutkan Baris, Cari & Ganti, Slug URL |
+| **Design** (17) | Color Picker, Palette Generator, Gradient Generator, Shadow Generator, Border Radius, Contrast Checker, Type Scale, Font Pairing, Text Shadow, Glassmorphism, CSS Blob, CSS clamp(), px ⇄ rem, Placeholder Image, Aspect Ratio, Lorem Ipsum, SVG ke PNG |
 | **Utilitas** (3) | Generator Password, Kalkulator Persen, Selisih Tanggal |
 
 Fitur lain: kotak "jatuhkan file" di beranda yang menyarankan alat yang cocok, pencarian (Ctrl K), Favorit dan Terakhir dibuka (disimpan di browser), serta tema terang dan gelap.
@@ -33,6 +34,7 @@ Di dalam `index.html`:
 
 - `T` — daftar alat teks/data. Tiap alat punya `id`, kategori `c`, nama `n`, deskripsi `d`, opsi `o`, contoh input `s`, dan fungsi `r(input, opsi)`.
 - `IMGT` — daftar alat gambar, dengan `r(gambar, opsi)` yang mengembalikan `{canvas, type, q}`, `{blob}`, atau `{html, text}`.
+- `DT` — daftar alat desain; memakai mesin alat teks (`tool()`), bisa mengembalikan `{html, text, file}`.
 - `P` — daftar alat PDF, dengan `r(files, opsi, progress)` yang mengembalikan `{files}` atau `{text}`.
 - `tool()`, `imgTool()`, `pdfTool()`, `signTool()` — tampilan halaman alat.
 - `home()`, `cat()`, `saved()`, `search()` — tampilan beranda, kategori, favorit/terakhir, dan pencarian.
