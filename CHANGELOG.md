@@ -1,5 +1,10 @@
 # Riwayat perubahan
 
+## v0.12.0 — 2026-12-15
+- **PDF ke PowerPoint kini bisa diedit.** Mode baru "Bisa diedit" (bawaan): setiap baris teks menjadi kotak teks PowerPoint asli di posisi yang sama, dengan ukuran huruf, tebal/miring, jenis huruf, dan warna mengikuti PDF. Gambar, garis, dan warna latar menjadi satu gambar di belakang teks.
+- Mode lama tetap ada sebagai "Tampilan persis" (setiap halaman jadi gambar).
+- Halaman tanpa teks (hasil scan) otomatis dijadikan gambar.
+
 ## v0.11.1 — 2026-12-15
 - Perbaikan: PDF ke PowerPoint gagal dengan pesan "Gagal memuat komponen PDF" karena alamat library PowerPoint di cdnjs tidak ada. Library kini dimuat dari jsDelivr.
 - Setiap library punya CDN cadangan: kalau cdnjs gagal atau diblokir, aplikasi otomatis mencoba jsDelivr (atau unpkg).
