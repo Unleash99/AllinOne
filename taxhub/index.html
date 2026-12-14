@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ringkasan · Tax Compliance Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F6F3;font-family:Inter,system-ui,sans-serif}
+a{color:#0F6E56;text-decoration:none}a:hover{color:#085041}
+button{font:inherit;cursor:pointer}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:13px}
+.t th{text-align:left;font-weight:500;color:#5B6660;padding:10px 12px;border-bottom:1px solid #E3E6E1;background:#FAFBF9}
+.t td{padding:11px 12px;border-bottom:1px solid #EEF0EC;vertical-align:middle}
+.t tbody tr:last-child td{border-bottom:none}
+.t tfoot td{border-top:1px solid #E3E6E1;font-weight:600;background:#FAFBF9}
+.nv{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;padding:9px 12px;border-radius:8px;color:#3E4943;font-size:14px;background:transparent;border:none;min-height:38px}
+.nv:hover{background:#EEF1ED;color:#16221C}
+.on,.on:hover{background:#E3F2EC;color:#085041;font-weight:500}
+.card{background:#FFFFFF;border:1px solid #E3E6E1;border-radius:12px}
+.btn{font-size:13px;font-weight:500;min-height:36px;padding:0 14px;border-radius:8px}
+.bp{background:#0F6E56;color:#FFFFFF;border:none}.bp:hover{background:#085041}
+.bs{background:#FFFFFF;color:#16221C;border:1px solid #D5DAD3}.bs:hover{background:#F5F6F3}
+.bg{background:transparent;color:#0F6E56;border:none}
+.chip{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:500;white-space:nowrap}
+.cr{color:#A32D2D;background:#FBE9E9}.ca{color:#7A4206;background:#FCEFD9}.cg{color:#085041;background:#E3F2EC}.cn{color:#3E4943;background:#EEF0EC}
+.kpi{text-align:left;background:#FFFFFF;border:1px solid #E3E6E1;border-radius:12px;padding:18px;color:#16221C}.kpi:hover{border-color:#9FE1CB}
+.lk{background:none;border:none;padding:0;color:#0F6E56;font-weight:500;font-size:13px}.lk:hover{text-decoration:underline}
+.ib{width:32px;height:32px;border-radius:8px;border:none;background:transparent;color:#3E4943;display:flex;align-items:center;justify-content:center}.ib:hover{background:#E3E6E1}.ib:disabled{color:#B3B8B2;background:transparent;cursor:default}
+
+[hidden]{display:none !important}
+.toast{position:fixed;right:24px;bottom:24px;background:#16221C;color:#FFFFFF;font-size:13px;padding:12px 16px;border-radius:10px;max-width:360px;line-height:1.45;z-index:10}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #16221C; min-height: 100vh; display: flex; flex-wrap: wrap">
+
+<aside style="flex: 1 1 240px; max-width: 260px; min-width: 220px; background: #FFFFFF; border-right: 1px solid #E3E6E1; padding: 20px 14px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 4px 8px">
+<div style="width: 32px; height: 32px; border-radius: 8px; background: #0F6E56; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 13px">TX</div>
+<div><div style="font-weight: 600; font-size: 15px">Tax Compliance Hub</div><div style="font-size: 12px; color: #5B6660">PI Grup</div></div>
+</div>
+<nav aria-label="Menu utama" style="display: flex; flex-direction: column; gap: 2px">
+<button class="nv" data-go="ringkasan"><span>Ringkasan</span></button>
+<button class="nv" data-go="ekualisasi"><span>Ekualisasi</span></button>
+<button class="nv" data-go="kontribusi"><span>Kontribusi pajak</span></button>
+<button class="nv" data-go="restitusi"><span>Restitusi</span></button>
+<button class="nv" data-go="kepatuhan"><span>Kepatuhan &amp; SKF</span></button>
+<button class="nv" data-go="skp"><span>SKP/STP</span></button>
+<button class="nv" data-go="fasilitas"><span>Fasilitas fiskal</span></button>
+<button class="nv" data-go="sengketa"><span>Sengketa</span></button>
+<button class="nv" data-go="review"><span>Antrean review</span><span class="chip ca pending-badge">4</span></button>
+</nav>
+<div style="margin-top: auto; padding: 12px; border-radius: 10px; background: #F5F6F3; font-size: 12px; color: #5B6660; line-height: 1.5">Seluruh hasil AI wajib direviu Tim Pajak sebelum digunakan.</div>
+</aside>
+
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px; max-width: 1200px">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div>
+<div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px"><span style="font-size: 12px; color: #5B6660">Masa pajak November 2026</span><span class="chip ca" style="font-size: 11px">Data ilustrasi</span></div>
+<h1 id="heading" style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.01em">Ringkasan kepatuhan pajak</h1>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<label style="display: flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #E3E6E1; border-radius: 8px; padding: 0 12px; min-height: 38px; font-size: 13px; color: #5B6660">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+<input type="search" placeholder="Cari Anper, dokumen, nomor ketetapan" aria-label="Cari" style="border: none; outline: none; font: inherit; width: 220px; background: transparent">
+</label>
+<button class="btn bp" id="primary">Unduh laporan</button>
+</div>
+</header>
+
+<section data-page="ringkasan" hidden>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<button class="kpi" data-go="ekualisasi"><div style="font-size: 13px; color: #5B6660">Selisih ekualisasi terbuka</div><div style="font-size: 28px; font-weight: 600; margin: 8px 0 4px">12</div><div style="font-size: 12px; color: #7A4206">Rp 4,8 M potensi koreksi fiskal</div></button>
+<button class="kpi" data-go="restitusi"><div style="font-size: 13px; color: #5B6660">Restitusi dalam proses</div><div style="font-size: 28px; font-weight: 600; margin: 8px 0 4px">Rp 312 M</div><div style="font-size: 12px; color: #0F6E56">9 permohonan, 2 cair bulan ini</div></button>
+<button class="kpi" data-go="skp"><div style="font-size: 13px; color: #5B6660">SKP/STP jatuh tempo ≤ 30 hari</div><div style="font-size: 28px; font-weight: 600; margin: 8px 0 4px">5</div><div style="font-size: 12px; color: #A32D2D">Eksposur Rp 21,3 M</div></button>
+<button class="kpi" data-go="sengketa"><div style="font-size: 13px; color: #5B6660">Perkara dengan tenggat ≤ 30 hari</div><div style="font-size: 28px; font-weight: 600; margin: 8px 0 4px">3</div><div style="font-size: 12px; color: #A32D2D">1 batas banding dalam 6 hari</div></button>
+</section>
+<section class="card" style="overflow: hidden">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 16px 18px; flex-wrap: wrap; gap: 8px"><h2 style="margin: 0; font-size: 16px; font-weight: 600">Tenggat terdekat</h2><button class="lk" data-go="kepatuhan">Lihat kalender pajak</button></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 760px">
+<thead><tr><th scope="col" style="width: 15%">Modul</th><th scope="col" style="width: 20%">Anper</th><th scope="col" style="width: 27%">Dokumen / tahap</th><th scope="col" style="width: 14%">Jatuh tempo</th><th scope="col" style="width: 12%">Sisa</th><th scope="col" style="width: 12%">PIC</th></tr></thead>
+<tbody>
+<tr><td><button class="lk" data-go="sengketa">Sengketa</button></td><td>Pupuk Kaltim</td><td><div>Pengajuan banding</div><div style="font-size: 12px; color: #5B6660">Atas keputusan keberatan</div></td><td>20 Des 2026</td><td><span class="chip cr">6 hari</span></td><td>Rina S.</td></tr>
+<tr><td><button class="lk" data-go="skp">SKP/STP</button></td><td>Petrokimia Gresik</td><td><div>Pelunasan SKPKB PPN</div><div style="font-size: 12px; color: #5B6660">Masa Juni 2025</div></td><td>27 Des 2026</td><td><span class="chip ca">13 hari</span></td><td>Bayu A.</td></tr>
+<tr><td><button class="lk" data-go="fasilitas">Fasilitas fiskal</button></td><td>Pupuk Kujang</td><td><div>Pengajuan tax allowance</div><div style="font-size: 12px; color: #5B6660">Dokumen 4 dari 6 lengkap</div></td><td>05 Jan 2027</td><td><span class="chip ca">22 hari</span></td><td>Dimas P.</td></tr>
+<tr><td><button class="lk" data-go="restitusi">Restitusi</button></td><td>Pupuk Sriwidjaja</td><td><div>Batas penerbitan SKPLB</div><div style="font-size: 12px; color: #5B6660">Tahap pemeriksaan</div></td><td>18 Jan 2027</td><td><span class="chip cg">35 hari</span></td><td>Sari W.</td></tr>
+<tr><td><button class="lk" data-go="kepatuhan">Kepatuhan</button></td><td>Pupuk Iskandar Muda</td><td><div>Lapor SPT Masa PPh</div><div style="font-size: 12px; color: #5B6660">Masa Desember 2026</div></td><td>20 Jan 2027</td><td><span class="chip cg">37 hari</span></td><td>Anper</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="card" style="padding: 18px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
+<div><h2 style="margin: 0 0 4px; font-size: 16px; font-weight: 600">Antrean review AI</h2><div style="font-size: 14px; color: #5B6660"><span class="pending-count">4</span> hasil AI menunggu keputusan Tim Pajak</div></div>
+<button class="btn bp" data-go="review">Buka antrean</button>
+</section>
+</div>
+</section>
+
+<section data-page="ekualisasi" hidden>
+<section class="card" style="overflow: hidden">
+<div style="padding: 16px 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px"><h2 style="margin: 0; font-size: 16px; font-weight: 600">Ekualisasi SAP vs SPT, Januari–November 2026</h2><span style="font-size: 13px; color: #5B6660">Diperbarui otomatis tiap masa</span></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 760px">
+<thead><tr><th scope="col" style="width: 22%">Anper</th><th scope="col" style="width: 16%">Peredaran SAP</th><th scope="col" style="width: 16%">Peredaran SPT PPN</th><th scope="col" style="width: 14%">Selisih</th><th scope="col" style="width: 16%">Potensi koreksi fiskal</th><th scope="col" style="width: 16%">Status</th></tr></thead>
+<tbody>
+<tr><td>Petrokimia Gresik</td><td>Rp 24,6 T</td><td>Rp 24,5 T</td><td style="color: #A32D2D">Rp 82 M</td><td>Rp 1,2 M</td><td><span class="chip ca">Menunggu review</span></td></tr>
+<tr><td>Pupuk Kaltim</td><td>Rp 31,2 T</td><td>Rp 31,2 T</td><td>Rp 0</td><td>–</td><td><span class="chip cg">Sesuai</span></td></tr>
+<tr><td>Pupuk Kujang</td><td>Rp 9,8 T</td><td>Rp 9,7 T</td><td style="color: #A32D2D">Rp 46 M</td><td>Rp 2,1 M</td><td><span class="chip cr">Perlu klarifikasi</span></td></tr>
+<tr><td>Pupuk Sriwidjaja</td><td>Rp 15,4 T</td><td>Rp 15,4 T</td><td>Rp 3 M</td><td>Rp 0,4 M</td><td><span class="chip cg">Dalam toleransi</span></td></tr>
+<tr><td>Pupuk Iskandar Muda</td><td>Rp 6,1 T</td><td>Rp 6,0 T</td><td style="color: #A32D2D">Rp 21 M</td><td>Rp 1,1 M</td><td><span class="chip ca">Menunggu review</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+<section data-page="kontribusi" hidden>
+<section class="card" style="overflow: hidden">
+<div style="padding: 16px 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px"><h2 style="margin: 0; font-size: 16px; font-weight: 600">Rekap kontribusi pajak per Anper</h2><span style="font-size: 13px; color: #5B6660">AI membaca SPT dan BPE, lalu mencocokkan dengan SAP</span></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 760px">
+<thead><tr><th scope="col" style="width: 24%">Anper</th><th scope="col" style="width: 14%">PPh</th><th scope="col" style="width: 14%">PPN</th><th scope="col" style="width: 14%">Lainnya</th><th scope="col" style="width: 14%">Total</th><th scope="col" style="width: 20%">Verifikasi</th></tr></thead>
+<tbody>
+<tr><td>Petrokimia Gresik</td><td>Rp 1,9 T</td><td>Rp 1,1 T</td><td>Rp 0,2 T</td><td>Rp 3,2 T</td><td><span class="chip cg">Tervalidasi</span></td></tr>
+<tr><td>Pupuk Kaltim</td><td>Rp 2,4 T</td><td>Rp 1,3 T</td><td>Rp 0,3 T</td><td>Rp 4,0 T</td><td><span class="chip cg">Tervalidasi</span></td></tr>
+<tr><td>Pupuk Kujang</td><td>Rp 0,6 T</td><td>Rp 0,4 T</td><td>Rp 0,1 T</td><td>Rp 1,1 T</td><td><span class="chip cr">Selisih BPE</span></td></tr>
+<tr><td>Pupuk Sriwidjaja</td><td>Rp 1,0 T</td><td>Rp 0,7 T</td><td>Rp 0,1 T</td><td>Rp 1,8 T</td><td><span class="chip cg">Tervalidasi</span></td></tr>
+<tr><td>Pupuk Iskandar Muda</td><td>Rp 0,4 T</td><td>Rp 0,3 T</td><td>Rp 0,1 T</td><td>Rp 0,8 T</td><td><span class="chip ca">Menunggu SPT</span></td></tr>
+</tbody>
+<tfoot><tr><td>Total PI Grup</td><td>Rp 6,3 T</td><td>Rp 3,8 T</td><td>Rp 0,8 T</td><td>Rp 10,9 T</td><td><br></td></tr></tfoot>
+</table>
+</div>
+</section>
+</section>
+
+<section data-page="restitusi" hidden>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px">
+<div class="card" style="padding: 14px"><div style="font-size: 12px; color: #5B6660">1 · Penelitian / pemeriksaan</div><div style="font-size: 20px; font-weight: 600; margin-top: 6px">4</div><div style="font-size: 12px; color: #3E4943">Rp 168 M</div></div>
+<div class="card" style="padding: 14px"><div style="font-size: 12px; color: #5B6660">2 · SKPLB / SKPPKP terbit</div><div style="font-size: 20px; font-weight: 600; margin-top: 6px">2</div><div style="font-size: 12px; color: #3E4943">Rp 74 M</div></div>
+<div class="card" style="padding: 14px"><div style="font-size: 12px; color: #5B6660">3 · SPMKP</div><div style="font-size: 20px; font-weight: 600; margin-top: 6px">1</div><div style="font-size: 12px; color: #3E4943">Rp 39 M</div></div>
+<div style="border: 1px solid #9FE1CB; background: #E3F2EC; border-radius: 12px; padding: 14px"><div style="font-size: 12px; color: #085041">4 · Pencairan</div><div style="font-size: 20px; font-weight: 600; margin-top: 6px; color: #085041">2</div><div style="font-size: 12px; color: #085041">Rp 31 M siap dipakai</div></div>
+</section>
+<section class="card" style="overflow: hidden">
+<div style="padding: 16px 18px"><h2 style="margin: 0; font-size: 16px; font-weight: 600">Permohonan restitusi</h2></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 760px">
+<thead><tr><th scope="col" style="width: 22%">Anper</th><th scope="col" style="width: 16%">Jenis &amp; masa</th><th scope="col" style="width: 12%">Nilai</th><th scope="col" style="width: 26%">Tahap</th><th scope="col" style="width: 14%">Batas keputusan</th><th scope="col" style="width: 10%">Sisa</th></tr></thead>
+<tbody>
+<tr><td>Pupuk Sriwidjaja</td><td>PPN Mei 2026</td><td>Rp 96 M</td><td><div style="display: flex; gap: 4px; margin-bottom: 4px"><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span></div><div style="font-size: 12px; color: #5B6660">Pemeriksaan</div></td><td>18 Jan 2027</td><td><span class="chip cg">35 hari</span></td></tr>
+<tr><td>Petrokimia Gresik</td><td>PPN Jun 2026</td><td>Rp 72 M</td><td><div style="display: flex; gap: 4px; margin-bottom: 4px"><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span></div><div style="font-size: 12px; color: #5B6660">Penelitian</div></td><td>02 Feb 2027</td><td><span class="chip cg">50 hari</span></td></tr>
+<tr><td>Pupuk Kaltim</td><td>PPh Badan 2025</td><td>Rp 74 M</td><td><div style="display: flex; gap: 4px; margin-bottom: 4px"><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span></div><div style="font-size: 12px; color: #5B6660">SKPLB terbit, menunggu SPMKP</div></td><td>23 Des 2026</td><td><span class="chip ca">9 hari</span></td></tr>
+<tr><td>Pupuk Kujang</td><td>PPN Jul 2026</td><td>Rp 39 M</td><td><div style="display: flex; gap: 4px; margin-bottom: 4px"><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span></div><div style="font-size: 12px; color: #5B6660">SPMKP terbit</div></td><td>–</td><td><span class="chip cn">–</span></td></tr>
+<tr><td>Pupuk Iskandar Muda</td><td>PPN Mar 2026</td><td>Rp 31 M</td><td><div style="display: flex; gap: 4px; margin-bottom: 4px"><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span></div><div style="font-size: 12px; color: #5B6660">Dana cair</div></td><td>–</td><td><span class="chip cg">Selesai</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</section>
+
+<section data-page="kepatuhan" hidden>
+<section class="card" style="overflow: hidden">
+<div style="padding: 16px 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px"><h2 style="margin: 0; font-size: 16px; font-weight: 600">Status kewajiban terhadap kalender pajak</h2><span style="font-size: 13px; color: #5B6660">Dipantau langsung, tidak menunggu laporan Anper</span></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 760px">
+<thead><tr><th scope="col" style="width: 24%">Anper</th><th scope="col" style="width: 16%">PPh Masa Nov</th><th scope="col" style="width: 16%">PPN Masa Nov</th><th scope="col" style="width: 16%">SPT Tahunan 2025</th><th scope="col" style="width: 14%">Tunggakan</th><th scope="col" style="width: 14%">Siap SKF</th></tr></thead>
+<tbody>
+<tr><td>Petrokimia Gresik</td><td><span class="chip cg">Lapor</span></td><td><span class="chip cn">Belum jatuh tempo</span></td><td><span class="chip cg">Lapor</span></td><td><span class="chip cr">Ada</span></td><td><span class="chip cr">Belum</span></td></tr>
+<tr><td>Pupuk Kaltim</td><td><span class="chip cg">Lapor</span></td><td><span class="chip cn">Belum jatuh tempo</span></td><td><span class="chip cg">Lapor</span></td><td><span class="chip cg">Tidak ada</span></td><td><span class="chip cg">Siap</span></td></tr>
+<tr><td>Pupuk Kujang</td><td><span class="chip cr">Terlambat</span></td><td><span class="chip cn">Belum jatuh tempo</span></td><td><span class="chip cg">Lapor</span></td><td><span class="chip cg">Tidak ada</span></td><td><span class="chip ca">Perlu cek</span></td></tr>
+<tr><td>Pupuk Sriwidjaja</td><td><span class="chip cg">Lapor</span></td><td><span class="chip cn">Belum jatuh tempo</span></td><td><span class="chip cg">Lapor</span></td><td><span class="chip cg">Tidak ada</span></td><td><span class="chip cg">Siap</span></td></tr>
+<tr><td>Pupuk Iskandar Muda</td><td><span class="chip ca">Setor, belum lapor</span></td><td><span class="chip cn">Belum jatuh tempo</span></td><td><span class="chip cg">Lapor</span></td><td><span class="chip cg">Tidak ada</span></td><td><span class="chip cg">Siap</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+<section data-page="skp" hidden>
+<section class="card" style="overflow: hidden">
+<div style="padding: 16px 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px"><h2 style="margin: 0; font-size: 16px; font-weight: 600">Register SKP/STP</h2><span style="font-size: 13px; color: #5B6660">Diekstrak AI dari dokumen ketetapan</span></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 760px">
+<thead><tr><th scope="col" style="width: 20%">Nomor ketetapan</th><th scope="col" style="width: 18%">Anper</th><th scope="col" style="width: 16%">Jenis</th><th scope="col" style="width: 16%">Pokok + sanksi</th><th scope="col" style="width: 14%">Jatuh tempo</th><th scope="col" style="width: 16%">Status</th></tr></thead>
+<tbody>
+<tr><td>[NOMOR SKPKB]</td><td>Petrokimia Gresik</td><td>SKPKB PPN</td><td>Rp 12,4 M</td><td>27 Des 2026</td><td><span class="chip ca">13 hari lagi</span></td></tr>
+<tr><td>[NOMOR STP]</td><td>Pupuk Kujang</td><td>STP PPh 21</td><td>Rp 0,6 M</td><td>30 Des 2026</td><td><span class="chip ca">Menunggu review</span></td></tr>
+<tr><td>[NOMOR SKPKB]</td><td>Pupuk Kaltim</td><td>SKPKB PPh 23</td><td>Rp 5,1 M</td><td>08 Jan 2027</td><td><span class="chip cn">Diajukan keberatan</span></td></tr>
+<tr><td>[NOMOR STP]</td><td>Pupuk Sriwidjaja</td><td>STP PPN</td><td>Rp 3,2 M</td><td>10 Des 2026</td><td><span class="chip cg">Lunas</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+<section data-page="fasilitas" hidden>
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<div class="card" style="padding: 18px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; gap: 8px"><span style="font-size: 12px; color: #5B6660">Pupuk Kujang</span><span class="chip ca">22 hari</span></div>
+<div style="font-size: 16px; font-weight: 600">Tax allowance</div>
+<div style="display: flex; gap: 4px"><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span></div>
+<div style="font-size: 13px; color: #3E4943">Persiapan dokumen · 4 dari 6 lengkap</div>
+<div style="font-size: 12px; color: #5B6660">Batas pengajuan 05 Jan 2027</div>
+</div>
+<div class="card" style="padding: 18px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; gap: 8px"><span style="font-size: 12px; color: #5B6660">Pupuk Kaltim</span><span class="chip cg">48 hari</span></div>
+<div style="font-size: 16px; font-weight: 600">Pembebasan PPN impor mesin</div>
+<div style="display: flex; gap: 4px"><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span></div>
+<div style="font-size: 13px; color: #3E4943">Diajukan · menunggu verifikasi</div>
+<div style="font-size: 12px; color: #5B6660">Batas pengajuan 31 Jan 2027</div>
+</div>
+<div class="card" style="padding: 18px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; gap: 8px"><span style="font-size: 12px; color: #5B6660">Petrokimia Gresik</span><span class="chip cr">SKF belum siap</span></div>
+<div style="font-size: 16px; font-weight: 600">Super deduction R&amp;D</div>
+<div style="display: flex; gap: 4px"><span style="flex: 1; height: 6px; border-radius: 3px; background: #0F6E56"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #E3E6E1"></span></div>
+<div style="font-size: 13px; color: #3E4943">Tertahan: masih ada tunggakan SKP</div>
+<div><button class="lk" data-go="skp">Lihat SKP/STP terkait</button></div>
+</div>
+</section>
+</section>
+
+<section data-page="sengketa" hidden>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<section class="card" style="flex: 2 1 480px; min-width: 0; overflow: hidden">
+<div style="padding: 16px 18px"><h2 style="margin: 0; font-size: 16px; font-weight: 600">Perkara aktif</h2></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 520px">
+<thead><tr><th scope="col" style="width: 26%">Anper</th><th scope="col" style="width: 24%">Objek</th><th scope="col" style="width: 18%">Tahap</th><th scope="col" style="width: 18%">Batas upaya hukum</th><th scope="col" style="width: 14%">Sisa</th></tr></thead>
+<tbody>
+<tr><td>Pupuk Kaltim</td><td>Koreksi PPh 23</td><td>Banding</td><td>20 Des 2026</td><td><span class="chip cr">6 hari</span></td></tr>
+<tr><td>Petrokimia Gresik</td><td>SKPKB PPN 2024</td><td>Keberatan</td><td>03 Jan 2027</td><td><span class="chip ca">20 hari</span></td></tr>
+<tr><td>Pupuk Kujang</td><td>PPh Badan 2023</td><td>Pemeriksaan</td><td>10 Jan 2027</td><td><span class="chip ca">27 hari</span></td></tr>
+<tr><td>Pupuk Sriwidjaja</td><td>PPN 2021</td><td>PK</td><td>–</td><td><span class="chip cn">Menunggu putusan</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="card" style="flex: 1 1 300px; min-width: 0; padding: 18px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 12px; color: #5B6660">Riset AI · Pupuk Kaltim, banding</div>
+<h2 style="margin: 0; font-size: 16px; font-weight: 600">Draf argumentasi siap direviu</h2>
+<div style="font-size: 14px; line-height: 1.55; color: #3E4943">4 putusan dengan pokok sengketa serupa ditemukan. Setiap sitasi tertaut ke dokumen sumbernya.</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 13px">
+<div style="padding: 10px 12px; border: 1px solid #E3E6E1; border-radius: 8px">[NOMOR PUTUSAN 1] · dikabulkan</div>
+<div style="padding: 10px 12px; border: 1px solid #E3E6E1; border-radius: 8px">[NOMOR PUTUSAN 2] · dikabulkan sebagian</div>
+<div style="padding: 10px 12px; border: 1px solid #E3E6E1; border-radius: 8px">[NOMOR PUTUSAN 3] · ditolak</div>
+</div>
+<button class="btn bs" data-go="review">Reviu draf</button>
+</section>
+</div>
+</section>
+
+
+<section data-page="review" hidden>
+<div id="reviews" style="display: flex; flex-direction: column; gap: 12px"></div>
+</section>
+</main>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+(function () {
+  var PAGES = {
+    ringkasan: ['Ringkasan', 'Ringkasan kepatuhan pajak', 'Unduh laporan', 'Laporan ringkasan disiapkan (simulasi).'],
+    ekualisasi: ['Ekualisasi', 'Ekualisasi berkelanjutan', 'Jalankan ekualisasi', 'Ekualisasi masa November 2026 dijalankan. Hasil masuk antrean review (simulasi).'],
+    kontribusi: ['Kontribusi pajak', 'Kontribusi pajak Anper', 'Unggah SPT/BPE', 'Dokumen diterima. AI membaca dan memvalidasi (simulasi).'],
+    restitusi: ['Restitusi', 'Tracking restitusi', 'Tambah permohonan', 'Form permohonan restitusi dibuka (simulasi).'],
+    kepatuhan: ['Kepatuhan & SKF', 'Kepatuhan & SKF', 'Kirim pengingat', 'Pengingat dikirim ke PIC Anper yang belum lapor (simulasi).'],
+    skp: ['SKP/STP', 'SKP/STP', 'Unggah ketetapan', 'AI mengekstrak ketetapan, hasilnya masuk antrean review (simulasi).'],
+    fasilitas: ['Fasilitas fiskal', 'Fasilitas fiskal', 'Tambah pengajuan', 'Form pengajuan fasilitas dibuka (simulasi).'],
+    sengketa: ['Sengketa', 'Sengketa & perkara', 'Cari putusan', 'Pencarian putusan serupa dijalankan (simulasi).'],
+    review: ['Antrean review', 'Antrean review AI', 'Setujui semua', 'Semua item disetujui.']
+  };
+  var reviews = [
+    { id: 1, modul: 'Ekualisasi', anper: 'Petrokimia Gresik', waktu: '2 jam lalu', text: 'AI menandai 3 selisih SAP vs SPT PPN Masa Oktober, termasuk 1 potensi koreksi fiskal Rp 1,2 M.', status: 'pending' },
+    { id: 2, modul: 'SKP/STP', anper: 'Pupuk Kujang', waktu: 'Kemarin', text: 'STP PPh 21 berhasil diekstrak: nomor ketetapan, pokok, sanksi, dan jatuh tempo. Mohon verifikasi nilai sanksi.', status: 'pending' },
+    { id: 3, modul: 'Sengketa', anper: 'Pupuk Kaltim', waktu: 'Kemarin', text: 'Draf argumentasi banding siap: 4 putusan serupa ditemukan, 6 sitasi dapat ditelusuri ke dokumen sumber.', status: 'pending' },
+    { id: 4, modul: 'Kontribusi pajak', anper: 'Pupuk Kujang', waktu: '3 hari lalu', text: 'Nilai PPh 23 di BPE berbeda Rp 46 juta dari rekap Anper. AI menyarankan memakai nilai BPE.', status: 'pending' }
+  ];
+  var current = 'ringkasan', timer;
+
+  function toast(msg) {
+    var el = document.getElementById('toast');
+    el.textContent = msg; el.hidden = false;
+    clearTimeout(timer); timer = setTimeout(function () { el.hidden = true; }, 2600);
+  }
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function renderReviews() {
+    var box = document.getElementById('reviews');
+    box.textContent = '';
+    reviews.forEach(function (r) {
+      var card = el('article', 'card');
+      card.style.cssText = 'padding:16px 18px;display:flex;flex-direction:column;gap:10px';
+      var meta = el('div');
+      meta.style.cssText = 'display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#5B6660';
+      meta.appendChild(el('span', null, r.modul + ' · ' + r.anper));
+      meta.appendChild(el('span', null, r.waktu));
+      var txt = el('div', null, r.text);
+      txt.style.cssText = 'font-size:14px;line-height:1.5';
+      var row = el('div');
+      row.style.cssText = 'display:flex;gap:10px;align-items:center;flex-wrap:wrap';
+      if (r.status === 'pending') {
+        var ok = el('button', 'btn bp', 'Setujui');
+        ok.onclick = function () { r.status = 'approved'; update(); toast('Disetujui. Data dipakai di dashboard.'); };
+        var rv = el('button', 'btn bs', 'Revisi');
+        rv.onclick = function () { r.status = 'revised'; update(); toast('Dikembalikan ke AI dengan umpan balik.'); };
+        row.appendChild(ok); row.appendChild(rv);
+      } else {
+        row.appendChild(el('span', 'chip ' + (r.status === 'approved' ? 'cg' : 'ca'),
+          r.status === 'approved' ? 'Disetujui, dipakai di dashboard' : 'Dikembalikan dengan umpan balik ke AI'));
+        var undo = el('button', 'lk', 'Batalkan');
+        undo.onclick = function () { r.status = 'pending'; update(); };
+        row.appendChild(undo);
+      }
+      card.appendChild(meta); card.appendChild(txt); card.appendChild(row);
+      box.appendChild(card);
+    });
+  }
+
+  function update() {
+    var n = reviews.filter(function (r) { return r.status === 'pending'; }).length;
+    document.querySelectorAll('.pending-count').forEach(function (e) { e.textContent = n; });
+    document.querySelectorAll('.pending-badge').forEach(function (e) { e.textContent = n; e.hidden = n === 0; });
+    renderReviews();
+  }
+
+  function show() {
+    var key = location.hash.replace(/^#\/?/, '');
+    if (!PAGES[key]) key = 'ringkasan';
+    current = key;
+    var m = PAGES[key];
+    document.querySelectorAll('[data-page]').forEach(function (s) { s.hidden = s.getAttribute('data-page') !== key; });
+    document.querySelectorAll('nav [data-go]').forEach(function (b) {
+      var on = b.getAttribute('data-go') === key;
+      b.classList.toggle('on', on);
+      if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+    });
+    document.getElementById('heading').textContent = m[1];
+    document.getElementById('primary').textContent = m[2];
+    document.title = m[0] + ' · Tax Compliance Hub';
+    window.scrollTo(0, 0);
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-go]');
+    if (t) { location.hash = '/' + t.getAttribute('data-go'); }
+  });
+  document.getElementById('primary').addEventListener('click', function () {
+    if (current === 'review') reviews.forEach(function (r) { if (r.status === 'pending') r.status = 'approved'; });
+    update(); toast(PAGES[current][3]);
+  });
+  window.addEventListener('hashchange', show);
+  update(); show();
+})();
+</script>
+</body>
+</html>
