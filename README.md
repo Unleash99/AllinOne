@@ -10,7 +10,7 @@ Kumpulan alat kecil untuk kerja harian yang berjalan sepenuhnya di browser. File
 |---|---|
 | **Gambar** (13) | Kompres, Konversi, Ubah Ukuran, Potong, Putar & Balik, Filter & Penyesuaian, Watermark, Info & EXIF, Hapus Metadata, Hapus Latar Polos, Ambil Palet Warna, Foto Profil, Ubah Banyak Gambar |
 | **Data** (16) | CSV Viewer, CSV Analyzer, CSV Hapus Duplikat, CSV ke JSON, JSON ke CSV, Ganti Pemisah CSV, CSV ke SQL, JSON Formatter, JSON Validator, JSON Minifier, JSON Urutkan Key, JSON Flatten, JSON Unflatten, JSON ke TypeScript, Kalkulator Statistik, Generator Data Dummy |
-| **PDF** (14) | Kompres PDF, Gabung, Pisah, Ambil Halaman, Hapus Halaman, Putar, Atur Urutan, Gambar ke PDF, Nomor Halaman, Watermark, Tanda Tangan PDF, PDF ke Gambar, PDF ke Teks, Info & Metadata |
+| **PDF** (15) | Kompres PDF, PDF ke PowerPoint, Gabung, Pisah, Ambil Halaman, Hapus Halaman, Putar, Atur Urutan, Gambar ke PDF, Nomor Halaman, Watermark, Tanda Tangan PDF, PDF ke Gambar, PDF ke Teks, Info & Metadata |
 | **Teks** (6) | Hitung Kata, Ubah Huruf, Hapus Baris Duplikat, Urutkan Baris, Cari & Ganti, Slug URL |
 | **Design** (17) | Color Picker, Palette Generator, Gradient Generator, Shadow Generator, Border Radius, Contrast Checker, Type Scale, Font Pairing, Text Shadow, Glassmorphism, CSS Blob, CSS clamp(), px ⇄ rem, Placeholder Image, Aspect Ratio, Lorem Ipsum, SVG ke PNG |
 | **Utilitas** (3) | Generator Password, Kalkulator Persen, Selisih Tanggal |
@@ -29,6 +29,7 @@ Library PDF dimuat dari cdnjs saat alat PDF pertama kali dibuka:
 - [pdf-lib](https://pdf-lib.js.org/) 1.17.1 — mengolah PDF (gabung, pisah, tanda tangan, dll.)
 - [PDF.js](https://mozilla.github.io/pdf.js/) 3.11.174 — pratinjau halaman, PDF ke gambar, PDF ke teks
 - [JSZip](https://stuk.github.io/jszip/) 3.10.1 — unduh banyak file sekaligus
+- [PptxGenJS](https://gitbrent.github.io/PptxGenJS/) 3.12.0 — membuat file PowerPoint (PDF ke PowerPoint)
 
 ## Struktur kode
 

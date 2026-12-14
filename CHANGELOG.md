@@ -1,5 +1,8 @@
 # Riwayat perubahan
 
+## v0.11.0 — 2026-12-15
+- Alat baru: **PDF ke PowerPoint**. Setiap halaman PDF menjadi satu slide PPTX dengan ukuran halaman yang sama; teks halaman bisa ikut masuk ke catatan pembicara. Pilihan kualitas gambar dan rentang halaman.
+
 ## v0.10.0 — 2026-12-10
 - Nama aplikasi diganti dari **Kotak Alat** menjadi **Ringkes**.
 - Logo baru "Laci" (lemari kecil dengan dua laci) di sidebar, plus favicon.
