@@ -320,11 +320,13 @@ const T=[
 ];
 /* ---------- PDF ---------- */
 const CDN='https://cdnjs.cloudflare.com/ajax/libs/';
-const LIB={pdflib:CDN+'pdf-lib/1.17.1/pdf-lib.min.js',pdfw:CDN+'pdf.js/3.11.174/pdf.worker.min.js',pdfjs:CDN+'pdf.js/3.11.174/pdf.min.js',zip:CDN+'jszip/3.10.1/jszip.min.js',pptx:CDN+'pptxgenjs/3.12.0/pptxgen.bundle.js'};
+const JD='https://cdn.jsdelivr.net/npm/',UP='https://unpkg.com/';
+const LIB={pdflib:[CDN+'pdf-lib/1.17.1/pdf-lib.min.js',JD+'pdf-lib@1.17.1/dist/pdf-lib.min.js'],pdfw:[CDN+'pdf.js/3.11.174/pdf.worker.min.js',JD+'pdfjs-dist@3.11.174/build/pdf.worker.min.js'],pdfjs:[CDN+'pdf.js/3.11.174/pdf.min.js',JD+'pdfjs-dist@3.11.174/build/pdf.min.js'],zip:[CDN+'jszip/3.10.1/jszip.min.js',JD+'jszip@3.10.1/dist/jszip.min.js'],pptx:[JD+'pptxgenjs@3.12.0/dist/pptxgen.bundle.js',UP+'pptxgenjs@3.12.0/dist/pptxgen.bundle.js']};
+const LIBN={pdflib:'pdf-lib',pdfw:'PDF.js',pdfjs:'PDF.js',zip:'JSZip',pptx:'PowerPoint'};
 const loaded={};
-const lib=k=>loaded[k]||(loaded[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=LIB[k];s.onload=ok;s.onerror=()=>{delete loaded[k];no(Error('Gagal memuat komponen PDF. Periksa koneksi internet lalu coba lagi.'))};document.head.append(s)}));
+const lib=k=>loaded[k]||(loaded[k]=(async()=>{for(const u of LIB[k]){try{await new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});return}catch{}}delete loaded[k];throw Error(`Gagal memuat komponen ${LIBN[k]}. Periksa koneksi internet, atau jaringan kantor mungkin memblokir cdnjs dan jsDelivr.`)})());
 const PL=async()=>{await lib('pdflib');return window.PDFLib};
-const PJ=async()=>{await lib('pdfw');await lib('pdfjs');const p=window.pdfjsLib;p.GlobalWorkerOptions.workerSrc=LIB.pdfw;return p};
+const PJ=async()=>{await lib('pdfw');await lib('pdfjs');const p=window.pdfjsLib;p.GlobalWorkerOptions.workerSrc=LIB.pdfw[0];return p};
 const openPJ=async f=>(await PJ()).getDocument({data:f.bytes.slice(),isEvalSupported:false}).promise;
 const loadPL=async f=>{const{PDFDocument}=await PL();try{return await PDFDocument.load(f.bytes,{ignoreEncryption:true})}catch(e){throw Error(f.name+' tidak bisa dibaca sebagai PDF')}};
 async function sub(d,idx){const o=await PDFLib.PDFDocument.create();(await o.copyPages(d,idx)).forEach(p=>o.addPage(p));return o.save()}

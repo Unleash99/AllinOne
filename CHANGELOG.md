@@ -1,5 +1,10 @@
 # Riwayat perubahan
 
+## v0.11.1 — 2026-12-15
+- Perbaikan: PDF ke PowerPoint gagal dengan pesan "Gagal memuat komponen PDF" karena alamat library PowerPoint di cdnjs tidak ada. Library kini dimuat dari jsDelivr.
+- Setiap library punya CDN cadangan: kalau cdnjs gagal atau diblokir, aplikasi otomatis mencoba jsDelivr (atau unpkg).
+- Pesan galat kini menyebut komponen mana yang gagal dimuat.
+
 ## v0.11.0 — 2026-12-15
 - Alat baru: **PDF ke PowerPoint**. Setiap halaman PDF menjadi satu slide PPTX dengan ukuran halaman yang sama; teks halaman bisa ikut masuk ke catatan pembicara. Pilihan kualitas gambar dan rentang halaman.
 

@@ -24,7 +24,7 @@ Semuanya ada di satu file, `index.html`. Tidak ada proses build.
 - **Lokal:** buka `index.html` di browser.
 - **GitHub Pages:** Settings → Pages → Deploy from a branch → `main` / root.
 
-Library PDF dimuat dari cdnjs saat alat PDF pertama kali dibuka:
+Library dimuat saat alat yang membutuhkannya pertama kali dibuka, dari cdnjs atau jsDelivr; kalau satu CDN gagal atau diblokir, aplikasi otomatis mencoba CDN cadangan (jsDelivr atau unpkg):
 
 - [pdf-lib](https://pdf-lib.js.org/) 1.17.1 — mengolah PDF (gabung, pisah, tanda tangan, dll.)
 - [PDF.js](https://mozilla.github.io/pdf.js/) 3.11.174 — pratinjau halaman, PDF ke gambar, PDF ke teks
